@@ -48,3 +48,17 @@
     v.pause();
   });
 })();
+
+// I vecchi link alla pagina Progetti (portfolio.html#restart e simili) portano alla pagina del progetto
+(function () {
+  const pages = {
+    '#restart': 'progetto-restart.html',
+    '#silent-alarm': 'progetto-silent-alarm.html',
+    '#dna': 'progetto-dna.html',
+    '#teleroma': 'progetto-teleroma-56-sport.html',
+    '#palazzo-fava': 'progetto-palazzo-fava.html'
+  };
+  if (/portfolio\.html$/.test(location.pathname) && pages[location.hash]) {
+    location.replace(pages[location.hash]);
+  }
+})();
