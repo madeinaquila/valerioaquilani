@@ -8,6 +8,8 @@ UX/UI designer: progettazione di prodotti digitali, UX research e AI.
 
 - **Progetti**
   - ReStart, app per il recupero fisico dopo il trapianto (Figma)
+  - Silent Alarm, app per iPhone e Apple Watch per le persone sorde (XD, Illustrator)
+  - DnA, identità visiva e social per una rivista di divulgazione scientifica
   - TeleRoma 56 Sport, rebranding di una TV storica di Roma (Illustrator, After Effects)
   - Palazzo Fava, identità visiva e segnaletica per uno spazio espositivo di Bologna
   - Anche dati: progetti di analisi con SQL, Python, NumPy ed Excel
