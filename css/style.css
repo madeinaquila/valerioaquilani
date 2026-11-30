@@ -226,6 +226,7 @@ a.project:hover .big{text-decoration:underline;text-decoration-thickness:3px;tex
   display:grid;grid-template-columns:repeat(3, minmax(0,1fr));gap:32px;
 }
 .case-img{grid-column:1 / -1;margin:0}
+.case-img .cover-block{height:100%}
 .case-img img{width:100%;height:auto;border-radius:var(--r-m)}
 .case-body h3{font-weight:900;font-stretch:80%;font-size:30px;text-transform:uppercase;line-height:1;margin-bottom:10px;color:var(--blu)}
 .case-body p{font-size:17px;line-height:1.6}
