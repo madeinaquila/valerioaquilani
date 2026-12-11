@@ -55,6 +55,8 @@
     '#restart': 'progetto-restart.html',
     '#silent-alarm': 'progetto-silent-alarm.html',
     '#trenord': 'progetto-trenord.html',
+    '#moncler': 'progetto-moncler.html',
+    '#quadro': 'progetto-quadro.html',
     '#dna': 'progetto-dna.html',
     '#teleroma': 'progetto-teleroma-56-sport.html',
     '#palazzo-fava': 'progetto-palazzo-fava.html'
